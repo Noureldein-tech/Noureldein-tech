@@ -1,6 +1,6 @@
 # Nour Maher
 
-Business Systems Developer based in Cairo, Egypt. I design and ship production accounting, fixed-asset, and executive BI systems across web, desktop, and mobile — where domain invariants, fail-closed security, and real operations meet.
+Software Developer (Business Systems) based in Cairo, Egypt. I design and ship production accounting, fixed-asset, and executive BI systems across web, desktop, and mobile — where domain invariants, fail-closed security, and real operations meet.
 
 Business Technology (BIS) graduate · Former remote Game Operations specialist (MENA) at **Level Infinite (Tencent)**.
 
@@ -26,4 +26,4 @@ Business Technology (BIS) graduate · Former remote Game Operations specialist (
 
 ## Elsewhere
 
-[nourmaher.cv](https://nourmaher.cv) · [ATS CV](https://nourmaher.cv/cv) · [LinkedIn](https://www.linkedin.com/in/nourmohamed01-expert) · [mnour4167@gmail.com](mailto:mnour4167@gmail.com)
+[nourmaher.cv](https://nourmaher.cv) · [ATS CV](https://nourmaher.cv/cv) · [mnour4167@gmail.com](mailto:mnour4167@gmail.com)
